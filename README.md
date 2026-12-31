@@ -35,11 +35,7 @@ I build REST APIs, database-backed web applications and mobile apps. I care abou
 
 Scalable backend architecture, database design, secure development, and data structures and algorithms.
 
-## GitHub Activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=boldhab&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
 
 ## Contact
 
