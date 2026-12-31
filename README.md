@@ -1,121 +1,48 @@
-#  Hi, I'm Habtamu Befekadu  
-**Full Stack Developer | Mobile App Developer | Backend Enthusiast**
+# Habtamu Befekadu
 
----
+**Backend-focused full-stack and mobile developer**
+Fourth-year Software Engineering student at Debre Birhan University, Ethiopia
 
-## About Me
+I build REST APIs, database-backed web applications and mobile apps. I care about clean, maintainable code, and I'm also interested in cybersecurity and system design.
 
-I am a **Software Engineering student** at **Debre Birhan University** and a passionate **Full Stack and Mobile App  Developer** with a strong interest in backend technologies.
+## Skills
 
-I enjoy building **modern, scalable web applications** and experimenting with new tools and frameworks. My focus is on writing **clean, efficient, and maintainable code** while delivering **user-friendly solutions**.
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, Kotlin, Dart |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express, Prisma |
+| Mobile | Flutter, Android, Jetpack Compose |
+| Data | PostgreSQL, Firebase, Room |
+| Tools | Git, GitHub |
 
-I’m always eager to **learn, collaborate**, and grow with like-minded developers.
+## Featured Projects
 
----
+| Project | Description | Built with |
+| --- | --- | --- |
+| **Attendify** | University attendance system with QR check-in and roles for admins, teachers and students | Kotlin, Jetpack Compose, Firebase, Room |
+| **HabOS** | Cross-platform app for managing study, productivity, fitness, finance and personal growth | Flutter, Node.js, Express, TypeScript, PostgreSQL, Prisma |
+| **AqarFlow** | Multi-tenant real estate CRM for properties, leads, agents, visits and deals | TypeScript, React, Node.js, Express, PostgreSQL, Prisma |
 
+## Experience
 
+- **Mobile Development Intern**, Raey Digital Ethiopia Technology PLC: Flutter app development
+- **Full-Stack Developer Intern**, G-Code
+- **Coordinator**, Hult Prize at Debre Birhan University: student engagement and innovation
+- **Participant**, INSA Summer Camp (5th Batch): technical learning program
 
-##  Languages
+## Currently Exploring
 
-![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
-![Java](https://img.shields.io/badge/-Java-000?&logo=Java&logoColor=007396)
-![C++](https://img.shields.io/badge/-C++-000?&logo=c%2b%2b&logoColor=00599C)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
-![SQL](https://img.shields.io/badge/-SQL-000?&logo=MySQL)
-![PHP](https://img.shields.io/badge/-PHP-000?&logo=PHP&logoColor=8892be)
+Scalable backend architecture, database design, secure development, and data structures and algorithms.
 
----
+## GitHub Activity
 
-##  Frontend Technologies
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript)
-![React](https://img.shields.io/badge/-React-000?&logo=React)
-![Next.js](https://img.shields.io/badge/-Next.js-000?&logo=Next.js)
-![Angular](https://img.shields.io/badge/-Angular-000?&logo=Angular)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-000?&logo=Tailwind-CSS)
-
----
-
-##  Backend Technologies
-
-![Node.js](https://img.shields.io/badge/-Node.js-000?&logo=node.js)
-![Express.js](https://img.shields.io/badge/-Express.js-000?&logo=Express)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-000?&logo=Spring)
-![Laravel](https://img.shields.io/badge/-Laravel-000?&logo=Laravel)
-
----
-
-##  Databases
-
-![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=MongoDB)
-![SQLite](https://img.shields.io/badge/-SQLite-000?&logo=SQLite)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?&logo=PostgreSQL)
-![MySQL](https://img.shields.io/badge/-MySQL-000?&logo=MySQL)
-
----
-
-##  Deployment & Version Control
-
-![Git](https://img.shields.io/badge/-Git-000?&logo=Git)
-![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=GitHub)
-![Netlify](https://img.shields.io/badge/-Netlify-000?&logo=Netlify)
-![Vercel](https://img.shields.io/badge/-Vercel-000?&logo=Vercel)
-
----
-
-## Design Tools
-
-![Canva](https://img.shields.io/badge/-Canva-000?&logo=Canva)
-
----
-
-##  Frontend Projects
-
-[![](https://img.shields.io/badge/-🏨%20Hotel%20Management-000)](https://github.com/boldhab/Hotel-managment-front-end)
-[![](https://img.shields.io/badge/-🏠%20Real%20Estate-000)](https://github.com/boldhab/Real-esate)
-[![](https://img.shields.io/badge/-👥%20Social%20Manager-000)](https://github.com/boldhab/scoial-manager)
-[![](https://img.shields.io/badge/-📝%20Task%20Management-000)](https://github.com/boldhab/Task_managment)
-[![](https://img.shields.io/badge/-🛒%20E--Commerce-000)](https://github.com/boldhab/e-commerce)
-[![](https://img.shields.io/badge/-🎮%20Games-000)](https://github.com/boldhab/Games)
-
----
-
-##  Full Stack Projects
-
-[![](https://img.shields.io/badge/-💼%20Job%20Site-000)](https://github.com/boldhab/job-site)
-[![](https://img.shields.io/badge/-%20Food%20Delivery-000)](https://github.com/boldhab/Food-Delivery)
-
----
-
-<!-- GitHub Profile Stats Section -->
-
-
-
-## GitHub Stats
 <p align="center">
-<img
-  height="170em"
-  src="https://github-readme-streak-stats.herokuapp.com/?user=boldhab&background=0D0D0D&border=2A2A2A&stroke=FF8C00&ring=FF8C00&fire=FF6B00&currStreakLabel=FF8C00&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888"
-/>  
-
-</p>
-  <br>
-
-  <br>
-
-
-
-
-
-
+  <img src="https://streak-stats.demolab.com/?user=boldhab&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
+## Contact
 
-## 🔗 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/habtam-befekadu) · [GitHub](https://github.com/boldhab) · [habtamubefekadu19@gmail.com](mailto:habtamubefekadu19@gmail.com)
 
-- 📍 **Location:** Debre Birhan, Ethiopia  
-- 💼 **LinkedIn:** [Habtamu Befekadu](https://www.linkedin.com/in/habtam-befekadu)  
-- 📧 **Email:** habtamubefekadu19@gmail.com  
-
-Feel free to reach out for **collaboration, internships, freelance opportunities, or tech discussions**."
+I'm open to software development opportunities and collaboration on meaningful projects.
